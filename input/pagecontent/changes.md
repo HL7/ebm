@@ -74,9 +74,11 @@ The PICOSpecification Profile of Group was added.
 
 The ResearchStudySupport Profile of DocumentReference was added.
 
+The StudyEligibilityCriteria Profile of Group had a MatchResultIsChangeable extension added to Group.characteristic.
+
 ### Changes for PublicationRecord Resource
 
----PublicationRecord Resource will be moved to an EBM-Incubator Implementation Guide---
+PublicationRecord Resource was moved to an EBM-Incubator Implementation Guide.
 
 ### Changes to Terminologies
 
@@ -90,7 +92,7 @@ New terminologies (CodeSystem and ValueSet pairs) were created for EvidenceRatin
 
 Adjustments were made to match the current (build) version of FHIR R6 as needed by adding or removing extensions upon FHIR version 6.0.0-ballot3. EvidenceVariableHandlingDetail extension was removed as it is no longer needed in FHIR version 6.0.0-snapshot1.
 
-Extensions added include ArtifactPublicationStatus, ArtifactRecorder, GuidelineRegistration, RelatesToClassifier, ResearchStudyIsLowInterventionTrial, and ResearchStudyIsRareDisease. 
+Extensions added include ArtifactPublicationStatus, ArtifactRecorder, GuidelineRegistration, MatchResultIsChangeable, RelatesToClassifier, ResearchStudyIsLowInterventionTrial, and ResearchStudyIsRareDisease. 
 
 Extensions removed (in favor of use of the FHIR Extensions Pack) include AdditionalLanguage.
 
